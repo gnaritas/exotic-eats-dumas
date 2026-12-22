@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Demo host: noindex via per-page meta tags and the X-Robots-Tag response header.
+# Canonical host is the slug subdomain — see canonical tags in every page head.
+
+Sitemap: https://exotic-eats-dumas-demo.up.railway.app/sitemap.xml

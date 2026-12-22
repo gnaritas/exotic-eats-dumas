@@ -1,0 +1,45 @@
+{
+ "slug": "exotic-eats-dumas",
+ "matched_name": "Exotic Eats",
+ "detail_name": "Exotic Eats \u2014 Instagram @_exotic.eats (Dumas TX sales-tax permit issued 2026-12-16; EXOTIC EATS LLC SOS effective 2026-12-02)",
+ "source": "instagram profile + post pages (no GBP listing yet; own-brand food photos, vision-checked 2026-12-22, no signage, no other business names)",
+ "harvested": "2026-12-22",
+ "photos": [
+  {
+   "file": "/Users/rleon/.hermes/projects/websites/photos/exotic-eats-dumas/final-1.jpg",
+   "bytes": 92211,
+   "w": 766,
+   "h": 820,
+   "sha256": "3242a9d4cda1be6350bda7f5798023c1ee29a8cabaa8ed65dc8ae8440e0e5b1b",
+   "alt": "Fruit platter with cantaloupe, orange slices, kiwi and halved passion fruit on a white plate",
+   "source": "instagram @_exotic.eats post Cr_xVOcODPh (May 8, 2023)"
+  },
+  {
+   "file": "/Users/rleon/.hermes/projects/websites/photos/exotic-eats-dumas/final-4.jpg",
+   "bytes": 87982,
+   "w": 758,
+   "h": 820,
+   "sha256": "77924051260f44d10e388877d602d925bd550a4d34aaabf8c9f9d3158f89f0cd",
+   "alt": "Avocado toast with smoked salmon and a seasoned egg, served with mango, berries and apple",
+   "source": "instagram @_exotic.eats post CroXCjhu6BD (April 29, 2023)"
+  },
+  {
+   "file": "/Users/rleon/.hermes/projects/websites/photos/exotic-eats-dumas/final-6.jpg",
+   "bytes": 116113,
+   "w": 656,
+   "h": 820,
+   "sha256": "03a044ee48071d0945ea4a1b60e4ca174fb6d6073a1cf6fbe78e6f02a72e01ba",
+   "alt": "Seared shrimp and lobster tail with asparagus and a fruit plate, set for dinner",
+   "source": "instagram @_exotic.eats post CdhYNDSsqy3 (May 13, 2022)"
+  },
+  {
+   "file": "/Users/rleon/.hermes/projects/websites/photos/exotic-eats-dumas/final-8.jpg",
+   "bytes": 148565,
+   "w": 780,
+   "h": 820,
+   "sha256": "ddccca3f0819d615ea8d2552c5ff56c0ede61065941da4d02c31c80e69e7b41b",
+   "alt": "Deconstructed salad platter with breaded chicken strips, avocado, cheese and fresh vegetables",
+   "source": "instagram @_exotic.eats post CXG4T2ZLibq (December 5, 2021)"
+  }
+ ]
+}

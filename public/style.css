@@ -1,0 +1,152 @@
+/* Exotic Eats — Dumas TX. Dark espresso + saffron + terracotta; serif display; no external fonts or scripts. */
+:root {
+  --ink: #16100c;
+  --panel: #1f1710;
+  --panel2: #251b12;
+  --line: #3a2b1d;
+  --cream: #f2e7d5;
+  --muted: #c8b49a;
+  --saffron: #e9a63c;
+  --terra: #c96f45;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--cream);
+  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, .display {
+  font-family: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, "Times New Roman", serif;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  margin: 0 0 0.5em;
+}
+h1 { font-size: clamp(2.1rem, 5.4vw, 3.6rem); }
+h2 { font-size: clamp(1.5rem, 3.4vw, 2.2rem); }
+h3 { font-size: 1.25rem; }
+a { color: var(--saffron); text-decoration: none; }
+a:hover { text-decoration: underline; }
+p { margin: 0 0 1em; }
+img { max-width: 100%; display: block; }
+.skip {
+  position: absolute; left: -9999px; top: 0; background: var(--saffron);
+  color: var(--ink); padding: 8px 14px; z-index: 99;
+}
+.skip:focus { left: 8px; }
+
+/* header */
+header.top {
+  position: sticky; top: 0; z-index: 20;
+  background: rgba(22, 16, 12, 0.96);
+  border-bottom: 1px solid var(--line);
+}
+.topwrap {
+  max-width: 1080px; margin: 0 auto; padding: 14px 20px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+}
+.brand {
+  font-family: Georgia, "Palatino Linotype", serif;
+  font-weight: 700; font-size: 1.35rem; color: var(--cream);
+  display: flex; flex-direction: column; line-height: 1.1;
+}
+.brand small {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-weight: 400; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--saffron); margin-top: 4px;
+}
+nav { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
+nav a { color: var(--muted); font-size: 0.95rem; }
+nav a:hover { color: var(--cream); text-decoration: none; }
+nav a.navcta {
+  border: 1px solid var(--saffron); color: var(--saffron);
+  padding: 7px 16px; border-radius: 999px;
+}
+nav a.navcta:hover { background: var(--saffron); color: var(--ink); }
+
+/* hero */
+.hero { padding: clamp(48px, 9vw, 96px) 20px clamp(40px, 7vw, 72px); position: relative; overflow: hidden; }
+.hero::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(560px 300px at 85% 10%, rgba(233, 166, 60, 0.10), transparent 70%),
+    radial-gradient(460px 280px at 8% 90%, rgba(201, 111, 69, 0.10), transparent 70%);
+}
+.herowrap { max-width: 1080px; margin: 0 auto; position: relative; }
+.kicker {
+  font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--saffron); margin-bottom: 18px;
+}
+.hero p.lede { font-size: clamp(1.05rem, 2.2vw, 1.25rem); color: var(--muted); max-width: 46em; }
+.btnrow { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 26px; }
+.btn {
+  display: inline-block; background: var(--saffron); color: var(--ink);
+  font-weight: 650; padding: 12px 22px; border-radius: 8px; border: 1px solid var(--saffron);
+}
+.btn:hover { text-decoration: none; filter: brightness(1.07); }
+.btn.ghost { background: transparent; color: var(--cream); border-color: var(--line); }
+.btn.ghost:hover { border-color: var(--saffron); color: var(--saffron); }
+
+/* citrus divider */
+.citrus { color: var(--terra); display: block; margin: 10px auto; opacity: 0.9; }
+
+/* sections */
+section.band { padding: clamp(40px, 6vw, 72px) 20px; border-top: 1px solid var(--line); }
+section.band.alt { background: var(--panel); }
+.wrap { max-width: 1080px; margin: 0 auto; }
+.center { text-align: center; }
+.lede { color: var(--muted); }
+
+/* ticket cards */
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 30px; }
+.card {
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 26px 24px 22px;
+  position: relative;
+}
+.card::before, .card::after {
+  content: ""; position: absolute; width: 12px; height: 12px; border-color: var(--saffron); border-style: solid;
+}
+.card::before { top: 8px; left: 8px; border-width: 1px 0 0 1px; }
+.card::after { bottom: 8px; right: 8px; border-width: 0 1px 1px 0; }
+.card .num { font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--terra); margin-bottom: 10px; }
+.card h3 { margin-bottom: 8px; }
+.card p { color: var(--muted); font-size: 0.98rem; margin-bottom: 14px; }
+.card p:last-child { margin-bottom: 0; }
+
+/* contact strip */
+.strip {
+  display: flex; gap: 16px; flex-wrap: wrap; align-items: center; justify-content: center;
+  background: var(--panel2); border: 1px dashed var(--line); border-radius: 14px;
+  padding: 26px 20px; margin-top: 34px;
+}
+.strip b { color: var(--saffron); font-weight: 650; }
+
+/* forms */
+form.contact { max-width: 640px; }
+label { display: block; margin: 16px 0 6px; font-size: 0.92rem; color: var(--muted); }
+input, select, textarea {
+  width: 100%; background: var(--panel2); color: var(--cream);
+  border: 1px solid var(--line); border-radius: 8px; padding: 11px 13px;
+  font: inherit;
+}
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--saffron); outline-offset: 1px; border-color: var(--saffron); }
+textarea { min-height: 130px; resize: vertical; }
+.formnote { font-size: 0.85rem; color: var(--muted); margin-top: 14px; }
+
+/* footer */
+footer.foot { border-top: 1px solid var(--line); padding: 40px 20px 56px; background: #120d09; }
+.footwrap { max-width: 1080px; margin: 0 auto; display: flex; gap: 24px; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; }
+.footline { color: var(--muted); font-size: 0.92rem; }
+.footline b { color: var(--cream); font-family: Georgia, serif; font-size: 1.05rem; display: block; margin-bottom: 6px; }
+.foot a { color: var(--saffron); }
+
+@media (max-width: 640px) {
+  .topwrap { justify-content: center; text-align: center; }
+  nav { justify-content: center; }
+}
